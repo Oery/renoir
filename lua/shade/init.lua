@@ -41,9 +41,7 @@ local function set_groups()
 		-- base
 		Normal = { fg = colorscheme.mainText, bg = bg },
 		LineNr = { fg = colorscheme.lineNumberText },
-		ColorColumn = {
-			bg = utils.shade(colorscheme.linkText, 0.5, colorscheme.editorBackground),
-		},
+		ColorColumn = {},
 		Conceal = {},
 		Cursor = { fg = colorscheme.editorBackground, bg = colorscheme.mainText },
 		lCursor = { link = 'Cursor' },
